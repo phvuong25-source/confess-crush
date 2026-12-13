@@ -138,7 +138,7 @@ $('#yes').click(function() {
             }).then((result) => {
                 if (result.isConfirmed || result.value) {
                     Swal.fire({
-                        imageUrl: 'img/ten_anh_cua_ban.png',
+                        imageUrl: 'img/duoi-chiec-o.png',
                         imageAlt: 'Kỷ niệm',
                         showConfirmButton: false,
                         background: 'transparent',
