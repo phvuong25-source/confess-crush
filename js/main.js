@@ -139,11 +139,11 @@ $('#yes').click(function() {
                 if (result.isConfirmed || result.value) {
                     Swal.fire({
                         imageUrl: 'img/duoi-chiec-o.png',
+                        imageWidth: 320,
                         imageAlt: 'Kỷ niệm',
                         showConfirmButton: false,
                         background: 'transparent',
                         backdrop: 'rgba(0,0,0,0.75)',
-                        width: 'auto',
                         padding: 0
                     });
                 }
