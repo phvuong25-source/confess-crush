@@ -139,12 +139,39 @@ $('#yes').click(function() {
                 if (result.isConfirmed || result.value) {
                     Swal.fire({
                         imageUrl: 'img/duoi-chiec-o.png',
-                        imageWidth: 320,
                         imageAlt: 'Kỷ niệm',
                         showConfirmButton: false,
-                        background: 'transparent',
-                        backdrop: 'rgba(0,0,0,0.75)',
-                        padding: 0
+                        width: '100vw',
+                        padding: 0,
+                        margin: 0,
+                        background: '#000',
+                        backdrop: '#000',
+                        customClass: {
+                            popup: 'full-screen-img-popup',
+                            image: 'full-screen-img-el'
+                        },
+                        didOpen: () => {
+                            const popup = Swal.getPopup();
+                            const img = Swal.getImage();
+                            if (popup) {
+                                popup.style.width = '100vw';
+                                popup.style.maxWidth = '100vw';
+                                popup.style.height = '100dvh';
+                                popup.style.margin = '0';
+                                popup.style.borderRadius = '0';
+                                popup.style.display = 'flex';
+                                popup.style.alignItems = 'center';
+                                popup.style.justifyContent = 'center';
+                            }
+                            if (img) {
+                                img.style.width = '100%';
+                                img.style.height = '100%';
+                                img.style.maxWidth = '100%';
+                                img.style.margin = '0';
+                                img.style.borderRadius = '0';
+                                img.style.objectFit = 'cover';
+                            }
+                        }
                     });
                 }
             })
