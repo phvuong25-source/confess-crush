@@ -1,12 +1,12 @@
 const CONFIG = {
     titleWeb: "Confession",
     introTitle: 'Hi bé Qhu',
-    introDesc: `Hướng dương luôn hướng mặt trời,<br>
-Còn anh chỉ muốn trọn đời hướng em.<br>
-Giữa bao ồn ã bon chen,<br>
-Quỳnh Như là nắng dịu êm anh tìm.<br>
-Nhẫn trao tay, giữ một niềm tin,<br>
-Cho anh chính thức làm "người thương" nha?`,
+    introDesc: `Hoa vàng hướng dương,<br>
+Tim anh hướng Như.<br>
+Hết giờ dùng thử,<br>
+Chốt đơn đi chứ?<br>
+Từ nay về sau,<br>
+Làm người yêu anh nhá!`,
     btnIntro: 'Mở sít rịt',
     title: 'Phải chăng em đã yêu ngay từ cái nhìn đầu tiên 🥰',
     desc: 'Phải chăng em đã say ngay từ lúc thấy nụ cười ấy ',
