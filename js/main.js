@@ -134,9 +134,18 @@ $('#yes').click(function() {
                 background: '#fff url("img/iput-bg.jpg")',
                 title: CONFIG.mess,
                 text: CONFIG.messDesc,
-                confirmButtonColor: '#83d0c9',
-                onClose: () => {
-                    window.location = CONFIG.messLink;
+                confirmButtonColor: '#83d0c9'
+            }).then((result) => {
+                if (result.isConfirmed || result.value) {
+                    Swal.fire({
+                        imageUrl: 'img/ten_anh_cua_ban.png',
+                        imageAlt: 'Kỷ niệm',
+                        showConfirmButton: false,
+                        background: 'transparent',
+                        backdrop: 'rgba(0,0,0,0.75)',
+                        width: 'auto',
+                        padding: 0
+                    });
                 }
             })
         }
